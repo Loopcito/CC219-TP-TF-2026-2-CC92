@@ -1,0 +1,9 @@
+streamlit>=1.37
+scikit-learn
+pandas
+numpy
+joblib
+spacy
+nrclex
+# en_core_web_sm: python -m spacy download en_core_web_sm
+# Opcional, solo para DistilBERT: torch, transformers

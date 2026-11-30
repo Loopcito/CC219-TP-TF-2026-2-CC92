@@ -34,11 +34,18 @@ code/
   03_Modelizacion_DistilBERT_Colab.ipynb     ajuste fino de DistilBERT (Google Colab, GPU T4)
   04_Comparacion_Final_McNemar_y_3_Niveles.ipynb  tabla comparativa, McNemar, error por sección, 3 niveles
   05_Polaridad_Emocional_NRC.ipynb           emociones con el léxico NRC y predicción de veracidad
+  app/                                       interfaz gráfica en Streamlit para el usuario final
   resultados/                                tablas (CSV) y figuras
   requirements.txt
 ```
 
 Orden de ejecución: 01 → 02 → 03 (en Colab; copiar `predicciones_test_bert.csv` y `resultados_test_bert.csv` a `code/resultados/`) → 04 → 05.
+
+## Interfaz gráfica
+
+App en Streamlit para que un usuario pegue una noticia y vea su nivel de veracidad, su emoción dominante y las palabras que más pesaron. Para ejecutarla: `cd code/app && streamlit run app.py` (detalle en [`code/app/LEEME.md`](code/app/LEEME.md)).
+
+![GUI](docs/gui_ejemplo.png)
 
 ## Resultados
 

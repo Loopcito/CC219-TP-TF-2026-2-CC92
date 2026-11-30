@@ -2,3 +2,4 @@ __pycache__/
 .ipynb_checkpoints/
 artefactos_*/
 *.pyc
+code/app/modelo_distilbert/
