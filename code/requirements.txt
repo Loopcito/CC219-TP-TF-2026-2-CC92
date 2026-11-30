@@ -1,0 +1,15 @@
+pandas
+numpy
+scikit-learn
+scipy
+matplotlib
+seaborn
+plotly
+spacy
+gensim
+xgboost
+pyarrow
+nrclex
+wordcloud
+torch
+transformers
